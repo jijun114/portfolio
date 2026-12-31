@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>CONTACT | Portfolio</title>
+</head>
+<body>
+
+
+<!-- Header -->
+<div id="header"></div>
+
+
+  <!-- Contact -->
+  <main class="contact-page">
+
+    <section class="contact-content">
+
+      <!-- 왼쪽 안내 영역 -->
+      <div class="contact-info">
+        <span class="contact-label">CONTACT</span>
+
+        <h1>함께 나누고 싶은 이야기가 있나요?</h1>
+
+        <p>
+          채용 및 협업 제안, 디자인에 관한 다양한 이야기를 기다립니다.
+        </p>
+
+        <a href="mailto:jjijun114@naver.com">
+          jjijun114@naver.com
+        </a>
+      </div>
+
+      <!-- 오른쪽 문의 양식 -->
+      <form
+        class="contact-form"
+        action="https://formsubmit.co/ajax/jijun114@naver.com"
+        method="POST"
+      >
+
+        <div class="form-group">
+          <label for="name">NAME <span>*</span></label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="이름을 입력해 주세요."
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="email">EMAIL <span>*</span></label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="답변받으실 이메일 주소"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="contact-type">CONTACT TYPE</label>
+          <select id="contact-type" name="contact-type">
+            <option value="" disabled selected>
+              문의 유형을 선택해 주세요.
+            </option>
+            <option value="채용 제안">채용 제안</option>
+            <option value="프로젝트 협업">프로젝트 협업</option>
+            <option value="기타">기타</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">MESSAGE <span>*</span></label>
+          <textarea
+            id="message"
+            name="message"
+            placeholder="전하고 싶은 내용을 자유롭게 작성해 주세요."
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="contact-submit">
+          SEND MESSAGE ↗
+        </button>
+
+        <input type="hidden" name="_subject" value="포트폴리오 홈페이지 문의">
+        <input type="hidden" name="_captcha" value="true">
+        <input type="hidden" name="_template" value="table">
+
+      </form>
+
+    </section>
+
+  </main>
+
+
+<!-- Footer -->
+<div id="footer"></div>
+
+<!-- 공통 Header와 Footer를 불러오는 JavaScript 연결 -->
+<script src="js/common.js"></script>
+<!-- Contact 페이지 이메일 전송 기능을 처리하는 JavaScript 연결 -->
+<script src="js/contact.js"></script>
+
+
+</body>
+</html>
